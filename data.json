@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-22T03:20:51Z",
- "generatedTs": 1797909651202,
- "obsKey": "netLiquidity:2026-12-16|repoSofr:2026-12-18|dxy:2026-12-21|hygOas:2026-12-18|yieldCurve:2026-12-21|realYield:2026-12-18",
+ "generated": "2026-12-22T19:55:32Z",
+ "generatedTs": 1797969332379,
+ "obsKey": "netLiquidity:2026-12-16|repoSofr:2026-12-21|dxy:2026-12-22|hygOas:2026-12-21|yieldCurve:2026-12-21|realYield:2026-12-18",
  "indicators": {
   "netLiquidity": {
    "score": 26.0,
@@ -13,25 +13,25 @@
    "n": 156
   },
   "repoSofr": {
-   "score": 88.6,
-   "date": "2026-12-18",
-   "ts": 1797552000000,
+   "score": 86.0,
+   "date": "2026-12-21",
+   "ts": 1797811200000,
    "source": "FRED",
    "freq": "daily",
    "n": 756
   },
   "dxy": {
-   "score": 93.6,
-   "date": "2026-12-21",
-   "ts": 1797811200000,
+   "score": 93.1,
+   "date": "2026-12-22",
+   "ts": 1797897600000,
    "source": "Yahoo (DXY)",
    "freq": "daily",
    "n": 756
   },
   "hygOas": {
-   "score": 95.1,
-   "date": "2026-12-18",
-   "ts": 1797552000000,
+   "score": 94.0,
+   "date": "2026-12-21",
+   "ts": 1797811200000,
    "source": "FRED",
    "freq": "daily",
    "n": 756
@@ -53,9 +53,9 @@
    "n": 756
   },
   "vix": {
-   "score": 54.8,
-   "date": "2026-12-21",
-   "ts": 1797811200000,
+   "score": 61.3,
+   "date": "2026-12-22",
+   "ts": 1797897600000,
    "source": "Yahoo",
    "freq": "daily",
    "n": 756
@@ -70,16 +70,16 @@
   },
   "breadth": {
    "score": 2.2,
-   "date": "2026-12-21",
-   "ts": 1797811200000,
+   "date": "2026-12-22",
+   "ts": 1797897600000,
    "source": "Yahoo",
    "freq": "daily",
    "n": 756
   },
   "crossAsset": {
-   "score": 6.1,
-   "date": "2026-12-21",
-   "ts": 1797811200000,
+   "score": 5.0,
+   "date": "2026-12-22",
+   "ts": 1797897600000,
    "source": "OKX",
    "freq": "daily",
    "n": 90
@@ -88,94 +88,94 @@
  "raw": {
   "netLiqB": 66,
   "netLiqLevelB": 5890,
-  "sofrBp": 3.0,
-  "dxy": 106.27,
-  "dxyPct": 93.6,
-  "hygOas": 3.65,
+  "sofrBp": 2.0,
+  "dxy": 106.11,
+  "dxyPct": 93.1,
+  "hygOas": 3.57,
   "curveBps": 16,
   "realYield": 2.84,
-  "vix": 17.0,
+  "vix": 17.57,
   "skew": 150.7,
-  "rspSpyChg": 7.31
+  "rspSpyChg": 7.47
  },
  "assets": {
   "BTC": {
-   "price": 45599.0,
-   "chg": -0.22,
-   "oiChg": 4.65,
+   "price": 45418.0,
+   "chg": 1.4,
+   "oiChg": -0.03,
    "date": "2026-12-22",
-   "ts": 1797909651202,
+   "ts": 1797969332379,
    "source": "Hyperliquid",
    "oiSource": "Hyperliquid (24h)"
   },
   "ETH": {
-   "price": 1506.4,
-   "chg": -0.02,
-   "oiChg": -2.18,
+   "price": 1482.7,
+   "chg": 0.35,
+   "oiChg": -3.01,
    "date": "2026-12-22",
-   "ts": 1797909651202,
+   "ts": 1797969332379,
    "source": "Hyperliquid",
    "oiSource": "Hyperliquid (24h)"
   },
   "GC": {
-   "price": 3633.0,
-   "chg": -0.08,
-   "date": "2026-12-21",
-   "ts": 1797811200000,
+   "price": 3613.3,
+   "chg": -0.62,
+   "date": "2026-12-22",
+   "ts": 1797897600000,
    "source": "Yahoo",
    "oiChg": 0.14,
    "oiSource": "CFTC COT أسبوعي (2026-12-16)"
   },
   "SI": {
-   "price": 42.095,
-   "chg": 0.41,
-   "date": "2026-12-21",
-   "ts": 1797811200000,
+   "price": 41.57,
+   "chg": -0.85,
+   "date": "2026-12-22",
+   "ts": 1797897600000,
    "source": "Yahoo",
    "oiChg": -1.26,
    "oiSource": "CFTC COT أسبوعي (2026-12-16)"
   },
   "CL": {
-   "price": 81.5,
-   "chg": -0.54,
-   "date": "2026-12-21",
-   "ts": 1797811200000,
+   "price": 84.38,
+   "chg": 2.98,
+   "date": "2026-12-22",
+   "ts": 1797897600000,
    "source": "Yahoo",
    "oiChg": -0.77,
    "oiSource": "CFTC COT أسبوعي (2026-12-16)"
   },
   "HG": {
-   "price": 5.4935,
-   "chg": 1.43,
-   "date": "2026-12-21",
-   "ts": 1797811200000,
+   "price": 5.474,
+   "chg": 1.07,
+   "date": "2026-12-22",
+   "ts": 1797897600000,
    "source": "Yahoo",
    "oiChg": 0.84,
    "oiSource": "CFTC COT أسبوعي (2026-12-16)"
   },
   "ES": {
-   "price": 7424.25,
-   "chg": 0.13,
-   "date": "2026-12-21",
-   "ts": 1797811200000,
+   "price": 7375.75,
+   "chg": -0.53,
+   "date": "2026-12-22",
+   "ts": 1797897600000,
    "source": "Yahoo",
    "oiChg": 5.08,
    "oiSource": "CFTC COT أسبوعي (2026-12-16)"
   },
   "NQ": {
-   "price": 28160.75,
-   "chg": -0.06,
-   "date": "2026-12-21",
-   "ts": 1797811200000,
+   "price": 27780.5,
+   "chg": -1.41,
+   "date": "2026-12-22",
+   "ts": 1797897600000,
    "source": "Yahoo",
    "oiChg": 7.11,
    "oiSource": "CFTC COT أسبوعي (2026-12-16)"
   },
   "ZN": {
-   "price": 105.9531,
-   "chg": -0.15,
-   "date": "2026-12-21",
-   "ts": 1797811200000,
+   "price": 105.9688,
+   "chg": -0.13,
+   "date": "2026-12-22",
+   "ts": 1797897600000,
    "source": "Yahoo",
    "oiChg": 0.15,
    "oiSource": "CFTC COT أسبوعي (2026-12-16)"
@@ -183,92 +183,51 @@
  },
  "sectors": {
   "XLK": {
-   "perf": 0.19,
-   "date": "2026-12-21"
+   "perf": -2.59,
+   "date": "2026-12-22"
   },
   "XLF": {
-   "perf": 0.07,
-   "date": "2026-12-21"
+   "perf": 0.27,
+   "date": "2026-12-22"
   },
   "XLV": {
-   "perf": 0.01,
-   "date": "2026-12-21"
+   "perf": 0.28,
+   "date": "2026-12-22"
   },
   "XLE": {
-   "perf": 0.83,
-   "date": "2026-12-21"
+   "perf": 1.58,
+   "date": "2026-12-22"
   },
   "XLY": {
-   "perf": -0.11,
-   "date": "2026-12-21"
+   "perf": 0.29,
+   "date": "2026-12-22"
   },
   "XLP": {
-   "perf": -2.11,
-   "date": "2026-12-21"
+   "perf": 0.7,
+   "date": "2026-12-22"
   },
   "XLI": {
-   "perf": 0.46,
-   "date": "2026-12-21"
+   "perf": -0.38,
+   "date": "2026-12-22"
   },
   "XLU": {
-   "perf": -0.3,
-   "date": "2026-12-21"
+   "perf": 0.33,
+   "date": "2026-12-22"
   },
   "XLB": {
-   "perf": -0.22,
-   "date": "2026-12-21"
+   "perf": 0.15,
+   "date": "2026-12-22"
   },
   "XLRE": {
-   "perf": -0.81,
-   "date": "2026-12-21"
+   "perf": 0.51,
+   "date": "2026-12-22"
   },
   "XLC": {
-   "perf": 1.09,
-   "date": "2026-12-21"
+   "perf": 0.62,
+   "date": "2026-12-22"
   }
  },
  "recent": [
-  {
-   "obsKey": "netLiquidity:2026-12-09|repoSofr:2026-12-14|dxy:2026-12-16|hygOas:2026-12-14|yieldCurve:2026-12-15|realYield:2026-12-14",
-   "ts": 1797402868973,
-   "values": {
-    "netLiquidity": 40.7,
-    "repoSofr": 67.9,
-    "dxy": 95.7,
-    "hygOas": 97.9,
-    "yieldCurve": 70.9,
-    "realYield": 95.4,
-    "vix": 92.7,
-    "skewPcr": 39.5,
-    "breadth": 0.1,
-    "crossAsset": 1.7
-   },
-   "prov": {
-    "netLiquidity": 1796774400000,
-    "repoSofr": 1797206400000,
-    "dxy": 1797379200000,
-    "hygOas": 1797206400000,
-    "yieldCurve": 1797292800000,
-    "realYield": 1797206400000,
-    "vix": 1797206400000,
-    "skewPcr": 1797206400000,
-    "breadth": 1797206400000,
-    "crossAsset": 1797292800000
-   },
-   "raw": {
-    "netLiqB": 31,
-    "netLiqLevelB": 5875,
-    "sofrBp": -1.0,
-    "dxy": 106.03,
-    "dxyPct": 95.7,
-    "hygOas": 3.85,
-    "curveBps": 17,
-    "realYield": 2.78,
-    "vix": 24.61,
-    "skew": 143.6,
-    "rspSpyChg": 10.62
-   }
-  },
   {
    "obsKey": "netLiquidity:2026-12-09|repoSofr:2026-12-15|dxy:2026-12-16|hygOas:2026-12-15|yieldCurve:2026-12-15|realYield:2026-12-15",
    "ts": 1797457541132,
@@ -637,15 +596,51 @@
     "skew": 150.7,
     "rspSpyChg": 7.31
    }
+  },
+  {
+   "obsKey": "netLiquidity:2026-12-16|repoSofr:2026-12-21|dxy:2026-12-22|hygOas:2026-12-21|yieldCurve:2026-12-21|realYield:2026-12-18",
+   "ts": 1797969332379,
+   "values": {
+    "netLiquidity": 26.0,
+    "repoSofr": 86.0,
+    "dxy": 93.1,
+    "hygOas": 94.0,
+    "yieldCurve": 74.7,
+    "realYield": 96.6,
+    "vix": 61.3,
+    "skewPcr": 70.4,
+    "breadth": 2.2,
+    "crossAsset": 5.0
+   },
+   "prov": {
+    "netLiquidity": 1797379200000,
+    "repoSofr": 1797811200000,
+    "dxy": 1797897600000,
+    "hygOas": 1797811200000,
+    "yieldCurve": 1797811200000,
+    "realYield": 1797552000000,
+    "vix": 1797897600000,
+    "skewPcr": 1797811200000,
+    "breadth": 1797897600000,
+    "crossAsset": 1797897600000
+   },
+   "raw": {
+    "netLiqB": 66,
+    "netLiqLevelB": 5890,
+    "sofrBp": 2.0,
+    "dxy": 106.11,
+    "dxyPct": 93.1,
+    "hygOas": 3.57,
+    "curveBps": 16,
+    "realYield": 2.84,
+    "vix": 17.57,
+    "skew": 150.7,
+    "rspSpyChg": 7.47
+   }
   }
  ],
  "oiHistory": {
   "BTC": [
-   [
-    1797086205306,
-    45653.0483,
-    "Hyperliquid"
-   ],
    [
     1797117160408,
     45835.54694,
@@ -735,14 +730,14 @@
     1797909651202,
     47130.5345000001,
     "Hyperliquid"
+   ],
+   [
+    1797969332379,
+    46608.73536,
+    "Hyperliquid"
    ]
   ],
   "ETH": [
-   [
-    1797086205306,
-    766340.7725999998,
-    "Hyperliquid"
-   ],
    [
     1797117160408,
     757404.8796000006,
@@ -831,6 +826,11 @@
    [
     1797909651202,
     714403.3989999997,
+    "Hyperliquid"
+   ],
+   [
+    1797969332379,
+    691385.9198000001,
     "Hyperliquid"
    ]
   ]
