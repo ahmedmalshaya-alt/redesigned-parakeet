@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-25T02:35:59Z",
- "generatedTs": 1798166159416,
+ "generated": "2026-12-25T19:20:05Z",
+ "generatedTs": 1798226405840,
  "obsKey": "netLiquidity:2026-12-16|repoSofr:2026-12-23|dxy:2026-12-24|hygOas:2026-12-23|yieldCurve:2026-12-24|realYield:2026-12-22",
  "indicators": {
   "netLiquidity": {
@@ -78,8 +78,8 @@
   },
   "crossAsset": {
    "score": 19.4,
-   "date": "2026-12-24",
-   "ts": 1798070400000,
+   "date": "2026-12-25",
+   "ts": 1798156800000,
    "source": "OKX",
    "freq": "daily",
    "n": 90
@@ -100,20 +100,20 @@
  },
  "assets": {
   "BTC": {
-   "price": 49552.0,
-   "chg": 5.06,
-   "oiChg": -0.82,
+   "price": 49374.7,
+   "chg": 1.96,
+   "oiChg": 3.02,
    "date": "2026-12-25",
-   "ts": 1798166159416,
+   "ts": 1798226405840,
    "source": "Hyperliquid",
    "oiSource": "Hyperliquid (24h)"
   },
   "ETH": {
-   "price": 1567.3,
-   "chg": 2.33,
-   "oiChg": 0.82,
+   "price": 1573.7,
+   "chg": 2.35,
+   "oiChg": -3.73,
    "date": "2026-12-25",
-   "ts": 1798166159416,
+   "ts": 1798226405840,
    "source": "Hyperliquid",
    "oiSource": "Hyperliquid (24h)"
   },
@@ -127,8 +127,8 @@
    "oiSource": "CFTC COT أسبوعي (2026-12-21)"
   },
   "SI": {
-   "price": 42.753,
-   "chg": 3.12,
+   "price": 42.424,
+   "chg": 2.32,
    "date": "2026-12-24",
    "ts": 1798070400000,
    "source": "Yahoo",
@@ -145,8 +145,8 @@
    "oiSource": "CFTC COT أسبوعي (2026-12-21)"
   },
   "HG": {
-   "price": 5.5135,
-   "chg": 1.89,
+   "price": 5.455,
+   "chg": 0.81,
    "date": "2026-12-24",
    "ts": 1798070400000,
    "source": "Yahoo",
@@ -172,8 +172,8 @@
    "oiSource": "CFTC COT أسبوعي (2026-12-21)"
   },
   "ZN": {
-   "price": 105.9219,
-   "chg": 0.03,
+   "price": 105.8906,
+   "chg": 0.0,
    "date": "2026-12-24",
    "ts": 1798070400000,
    "source": "Yahoo",
@@ -735,6 +735,11 @@
     1798166159416,
     48499.65416,
     "Hyperliquid"
+   ],
+   [
+    1798226405840,
+    49982.72374,
+    "Hyperliquid"
    ]
   ],
   "ETH": [
@@ -831,6 +836,11 @@
    [
     1798166159416,
     667083.0992000003,
+    "Hyperliquid"
+   ],
+   [
+    1798226405840,
+    653318.9544,
     "Hyperliquid"
    ]
   ]
