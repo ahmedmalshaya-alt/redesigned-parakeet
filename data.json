@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2027-01-01T20:52:55Z",
- "generatedTs": 1798836775272,
+ "generated": "2027-01-02T02:42:29Z",
+ "generatedTs": 1798857749035,
  "obsKey": "netLiquidity:2026-12-30|repoSofr:2026-12-30|dxy:2026-12-31|hygOas:2026-12-30|yieldCurve:2026-12-31|realYield:2026-12-30",
  "indicators": {
   "netLiquidity": {
@@ -77,7 +77,7 @@
    "n": 756
   },
   "crossAsset": {
-   "score": 22.8,
+   "score": 15.0,
    "date": "2027-01-01",
    "ts": 1798761600000,
    "source": "OKX",
@@ -100,20 +100,20 @@
  },
  "assets": {
   "BTC": {
-   "price": 48814.4,
-   "chg": -0.95,
-   "oiChg": -5.71,
-   "date": "2027-01-01",
-   "ts": 1798836775272,
+   "price": 47256.0,
+   "chg": -4.09,
+   "oiChg": -4.76,
+   "date": "2027-01-02",
+   "ts": 1798857749035,
    "source": "Hyperliquid",
    "oiSource": "Hyperliquid (24h)"
   },
   "ETH": {
-   "price": 1603.11,
-   "chg": 1.02,
-   "oiChg": 1.36,
-   "date": "2027-01-01",
-   "ts": 1798836775272,
+   "price": 1545.5,
+   "chg": -3.01,
+   "oiChg": -1.91,
+   "date": "2027-01-02",
+   "ts": 1798857749035,
    "source": "Hyperliquid",
    "oiSource": "Hyperliquid (24h)"
   },
@@ -642,11 +642,6 @@
  "oiHistory": {
   "BTC": [
    [
-    1797992619303,
-    47052.23428,
-    "Hyperliquid"
-   ],
-   [
     1798054611403,
     49331.3054,
     "Hyperliquid"
@@ -735,14 +730,14 @@
     1798836775272,
     55751.97564,
     "Hyperliquid"
+   ],
+   [
+    1798857749035,
+    52758.88456,
+    "Hyperliquid"
    ]
   ],
   "ETH": [
-   [
-    1797992619303,
-    669650.6549999997,
-    "Hyperliquid"
-   ],
    [
     1798054611403,
     657135.7002000002,
@@ -831,6 +826,11 @@
    [
     1798836775272,
     639388.8712000002,
+    "Hyperliquid"
+   ],
+   [
+    1798857749035,
+    615043.9048,
     "Hyperliquid"
    ]
   ]
